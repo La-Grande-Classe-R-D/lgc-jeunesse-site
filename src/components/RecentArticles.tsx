@@ -29,6 +29,7 @@ export function RecentArticles({ articles }: RecentArticlesProps) {
                   src={article.imageUrl}
                   alt={article.title}
                   className="card__image"
+                  sizes="(min-width: 80rem) 38rem, (min-width: 48rem) 50vw, 100vw"
                 />
               </div>
               <div className="card__body">

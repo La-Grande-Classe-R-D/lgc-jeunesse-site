@@ -30,6 +30,7 @@ export function DossiersSection({ dossiers }: DossiersSectionProps) {
                   src={dossier.imageUrl}
                   alt={dossier.title}
                   className={dossier.contain ? "tile__image tile__image--contain" : "tile__image"}
+                  sizes="(min-width: 80rem) 18rem, (min-width: 48rem) 25vw, 100vw"
                 />
               </div>
               <h3 className="tile__title">

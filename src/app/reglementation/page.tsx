@@ -122,7 +122,7 @@ export default function ReglementationPage() {
         <div className="container">
           <div className="formation-banner">
               <Image
-                src="/asset/logo-blanc-bleu.png"
+                src="/asset/logo-dom.jpg"
                 alt=""
                 className="formation-banner__image"
                 width={176}

@@ -117,6 +117,7 @@ export function Footer() {
     { label: "La grande classe", href: "https://lagrandeclasse.fr", newTab: true },
     { label: "Qui sommes-nous ?", href: "https://lagrandeclasse.fr/", newTab: true },
     { label: "Mentions légales", modal: "legal" },
+    { label: "Accessibilité handicap", href: "/formation#handicap" },
     { label: "Plan du site", modal: "sitemap" },
     { label: "Contact", modal: "contact" },
   ];
@@ -136,7 +137,7 @@ export function Footer() {
     {
       title: "Petite Enfance",
       items: [
-        { label: "Editeur du site", value: "LGC - recherche & développement" },
+        { label: "Editeur du site", value: "LGC DOM" },
         { label: "Siege social", value: "9 Rue de Saint-Denis, 93400 Saint-Ouen-sur-Seine." },
         { label: "SIRET", value: "882 144 884 00013." },
         { label: "Directeur de la publication", value: "Niang Ismael." },
@@ -159,6 +160,7 @@ export function Footer() {
   const sitemapLinks = [
     { label: "Petite enfance", href: "/#menu-nav" },
     { label: "Formation", href: "/formation" },
+    { label: "Accessibilité handicap", href: "/formation#handicap" },
     { label: "Aides Finance", href: "/aide_finance" },
     { label: "Réglementation", href: "/reglementation" },
     { label: "Pratiques professionnelles", href: "/pratiques-professionnelles" },
@@ -345,7 +347,7 @@ export function Footer() {
                 <div className="footer-modal__header">
                   <h2 className="footer-modal__title" id={modalContent.titleId}>
                     <Image
-                      src="/asset/logo-blanc-bleu.png"
+                      src="/asset/logo-dom.jpg"
                       alt=""
                       className="footer-modal__logo"
                       aria-hidden="true"
@@ -372,7 +374,7 @@ export function Footer() {
 
           {/* Copyright */}
           <div className="footer__copyright">
-            {new Date().getFullYear()} LGC jeunesse. Tous droits reserves.
+            {new Date().getFullYear()} LGC DOM. Tous droits reserves.
           </div>
         </div>
       </div>

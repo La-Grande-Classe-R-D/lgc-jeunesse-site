@@ -47,17 +47,14 @@ export function Header({ isVisible = true, onContactOpen }: HeaderProps) {
             }}
           >
             <Image
-              src="/asset/logo-blanc-bleu.png"
-              alt="Logo Lgc Jeunesse"
+              src="/asset/logo-dom.jpg"
+              alt="Logo LGC DOM"
               className="header-logo__icon"
               width={72}
               height={72}
-              priority
+              preload
               sizes="3.4375rem"
             />
-            <span className="header-logo__text">
-              LGC <span className="header-logo__text-muted">Jeunesse</span>
-            </span>
           </Link>
 
           <nav

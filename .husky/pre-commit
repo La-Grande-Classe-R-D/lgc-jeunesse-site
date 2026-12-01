@@ -1,0 +1,10 @@
+# 1. Secrets : bloque le commit si gitleaks trouve une clé ou un mot de passe dans les fichiers indexés.
+if command -v gitleaks >/dev/null 2>&1; then
+  gitleaks git --pre-commit --staged --redact --no-banner --verbose
+else
+  echo "⚠ gitleaks n'est pas installé : scan des secrets ignoré pour ce commit (la CI le fera)."
+  echo "  Pour l'installer : winget install Gitleaks.Gitleaks"
+fi
+
+# 2. Tests unitaires (Vitest)
+npm test

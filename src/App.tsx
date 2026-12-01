@@ -122,7 +122,7 @@ export default function App() {
     {
       id: 2,
       title: "Atelier d'anglais",
-      imageUrl: "/asset/ateliers-anglais_LGC-DOM.png",
+      imageUrl: "/asset/ateliers-anglais_LGC-DOM.jpg",
       contain: true,
     },
     {
@@ -275,8 +275,6 @@ export default function App() {
                   Votre navigateur ne supporte pas la lecture de vidéos.
                 </video>
               </div>
-              <span className="hero__blob hero__blob--orange" aria-hidden="true" />
-              <span className="hero__blob hero__blob--blue" aria-hidden="true" />
             </div>
           </div>
         </div>
