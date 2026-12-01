@@ -92,7 +92,7 @@ export default function PratiquesProfessionnellesPage() {
                 className="formation-hero__image"
                 width={1080}
                 height={720}
-                priority
+                preload
                 sizes="(max-width: 768px) 100vw, 22rem"
               />
             </div>
@@ -121,7 +121,7 @@ export default function PratiquesProfessionnellesPage() {
         <div className="container">
           <div className="formation-banner">
               <Image
-                src="/asset/logo-blanc-bleu.png"
+                src="/asset/logo-dom.jpg"
                 alt=""
                 className="formation-banner__image"
                 width={176}

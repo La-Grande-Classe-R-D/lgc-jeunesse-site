@@ -133,7 +133,7 @@ Nous nous occupons de toute la partie administrative
                 className="formation-hero__image"
                 width={1080}
                 height={720}
-                priority
+                preload
                 sizes="(max-width: 768px) 100vw, 22rem"
               />
             </div>
@@ -159,7 +159,7 @@ Nous nous occupons de toute la partie administrative
               <div className="finance-modal__intro">
                 <div className="finance-modal__eyebrow-row">
                   <Image
-                    src="/asset/logo-blanc-bleu.png"
+                    src="/asset/logo-dom.jpg"
                     alt="Illustration ballons"
                     className="finance-modal__intro-image"
                     width={48}
@@ -254,7 +254,7 @@ Nous nous occupons de toute la partie administrative
         <div className="container">
           <div className="formation-banner">
             <Image
-              src="/asset/logo-blanc-bleu.png"
+              src="/asset/logo-dom.jpg"
               alt=""
               className="formation-banner__image"
               width={176}

@@ -104,7 +104,6 @@
   --sidebar-ring: oklch(0.439 0 0);
   --text-title:  oklch(44.99% 0.29596 267.049); 
 
-
 }
 
 /* Base styles (Tailwind @apply replaced with plain CSS) */
@@ -192,39 +191,11 @@ html {
   scroll-behavior: smooth;
 }
 
-html.lenis,
-html.lenis body {
-  height: auto;
-}
-
-.lenis.lenis-smooth {
-  scroll-behavior: auto !important;
-  /* Disable scroll-snap when Lenis is active to avoid conflicts */
-  scroll-snap-type: none;
-}
-
-.lenis.lenis-smooth [data-lenis-prevent] {
-  overscroll-behavior: contain;
-}
-
-.lenis.lenis-stopped {
-  overflow: hidden;
-}
-
-.lenis.lenis-stopped body {
-  overflow: hidden;
-}
-
-.lenis.lenis-scrolling iframe {
-  pointer-events: none;
-}
-
 /* Sections with snap points */
 .snap-section {
   scroll-snap-align: start;
   scroll-snap-stop: always;
 }
-
 
 /* Utility classes to use next/font variables in JSX */
 .font-poppins { font-family: var(--font-poppins), system-ui, sans-serif; }

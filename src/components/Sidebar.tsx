@@ -91,6 +91,7 @@ export function Sidebar({ newsItems }: SidebarProps) {
                         src={item.imageUrl}
                         alt={item.title}
                         className="sidebar-item__image"
+                        sizes="5rem"
                       />
                     </div>
                     <p className="sidebar-item__text line-clamp-3 sidebar-item__text--link">
@@ -106,6 +107,7 @@ export function Sidebar({ newsItems }: SidebarProps) {
                       src={item.imageUrl}
                       alt={item.title}
                       className="sidebar-item__image"
+                      sizes="5rem"
                     />
                   </div>
                   <p className="sidebar-item__text line-clamp-3">

@@ -112,7 +112,7 @@ C’est pourquoi chaque intervenant est recruté selon des critères exigeants :
                 className="formation-hero__image"
                 width={1080}
                 height={720}
-                priority
+                preload
                 sizes="(max-width: 768px) 100vw, 22rem"
               />
             </div>
@@ -141,7 +141,7 @@ C’est pourquoi chaque intervenant est recruté selon des critères exigeants :
         <div className="container">
           <div className="formation-banner">
               <Image
-                src="/asset/logo-blanc-bleu.png"
+                src="/asset/logo-dom.jpg"
                 alt=""
                 className="formation-banner__image"
                 width={176}
