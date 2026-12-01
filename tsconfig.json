@@ -40,6 +40,9 @@
   "include": [
     "next-env.d.ts",
     "src",
+    "__tests__",
+    "vitest.config.mts",
+    "vitest.setup.ts",
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts"
   ],
