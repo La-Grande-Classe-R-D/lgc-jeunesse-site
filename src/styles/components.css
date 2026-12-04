@@ -2337,8 +2337,10 @@ video.hero__image {
   transition: border-color 0.2s;
 }
 
-.chatbot-modal__input:focus {
+.chatbot-modal__input:focus-visible {
   border-color: var(--green-primary);
+  outline: 2px solid var(--green-primary);
+  outline-offset: 2px;
 }
 
 .chatbot-modal__input:disabled {

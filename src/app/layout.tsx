@@ -79,9 +79,10 @@ export default function RootLayout({
       <body className="app-body">
         <JsonLd data={{
           "@context": "https://schema.org",
-          "@type": "LocalBusiness",
+          "@type": ["LocalBusiness", "EducationalOrganization"],
           "@id": "https://lgc-jeunesse.lagrandeclasse.fr/#organization",
           "name": "LGC Jeunesse",
+          "alternateName": "La Grande Classe - Petite enfance",
           "url": "https://lgc-jeunesse.lagrandeclasse.fr",
           "logo": "https://lgc-jeunesse.lagrandeclasse.fr/asset/icone-lgc.png",
           "image": "https://lgc-jeunesse.lagrandeclasse.fr/asset/icone-lgc.png",
@@ -94,7 +95,7 @@ export default function RootLayout({
             "addressCountry": "FR",
           },
           "telephone": "+33603177061",
-          "email": "amel.benhamdi@grandeclasse.fr",
+          "email": "contact@lagrandeclasse.fr",
           "areaServed": [
             { "@type": "City", "name": "Saint-Ouen-sur-Seine" },
             { "@type": "AdministrativeArea", "name": "Seine-Saint-Denis" },
@@ -110,6 +111,7 @@ export default function RootLayout({
           "@type": "WebSite",
           "@id": "https://lgc-jeunesse.lagrandeclasse.fr/#website",
           "name": "La Grande Classe - Petite enfance",
+          "alternateName": "LGC Jeunesse",
           "url": "https://lgc-jeunesse.lagrandeclasse.fr",
           "publisher": { "@id": "https://lgc-jeunesse.lagrandeclasse.fr/#organization" },
           "inLanguage": "fr-FR",

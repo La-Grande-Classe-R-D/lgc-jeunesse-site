@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { JsonLd } from "@/components/JsonLd";
+import { breadcrumbJsonLd } from "@/lib/schema";
 
 export const metadata: Metadata = {
   title: "Formation petite enfance | LGC Jeunesse",
@@ -65,6 +66,7 @@ const highlights = [
 export default function FormationPage() {
   return (
     <div className="formation-page">
+      <JsonLd data={breadcrumbJsonLd("Formation", "/formation")} />
       <JsonLd data={{
         "@context": "https://schema.org",
         "@type": "WebPage",
@@ -75,6 +77,16 @@ export default function FormationPage() {
         "inLanguage": "fr-FR",
         "isPartOf": { "@id": "https://lgc-jeunesse.lagrandeclasse.fr/#website" },
         "publisher": { "@id": "https://lgc-jeunesse.lagrandeclasse.fr/#organization" },
+      }} />
+      <JsonLd data={{
+        "@context": "https://schema.org",
+        "@type": "Course",
+        "name": "Formations professionnelles en anglais (CPF) pour la petite enfance",
+        "description": "Formations professionnelles en anglais éligibles au CPF pour les professionnels de la petite enfance. Certification Bright Language, parcours personnalisé.",
+        "inLanguage": "fr-FR",
+        "teaches": "Anglais professionnel pour la petite enfance",
+        "url": "https://lgc-jeunesse.lagrandeclasse.fr/formation",
+        "provider": { "@id": "https://lgc-jeunesse.lagrandeclasse.fr/#organization" },
       }} />
       <section className="section section--white formation-hero">
         <div className="container">
