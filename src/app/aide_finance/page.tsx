@@ -4,6 +4,8 @@ import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 import { useFocusTrap } from "@/lib/useFocusTrap";
 import { openContactModal } from "@/lib/contactModalEvent";
+import { JsonLd } from "@/components/JsonLd";
+import { breadcrumbJsonLd } from "@/lib/schema";
 
 const MODAL_EXIT_DURATION_MS = 260;
 
@@ -95,6 +97,18 @@ export default function AideFinancePage() {
 
   return (
     <div className="formation-page">
+      <JsonLd data={breadcrumbJsonLd("Aides financières", "/aide_finance")} />
+      <JsonLd data={{
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://lgc-jeunesse.lagrandeclasse.fr/aide_finance",
+        "url": "https://lgc-jeunesse.lagrandeclasse.fr/aide_finance",
+        "name": "Aides financières garde d'enfants | LGC Jeunesse",
+        "description": "Aides financières disponibles pour la garde d'enfants à domicile : CLCMG (CAF), crédit d'impôt, aides employeur et accompagnement administratif.",
+        "inLanguage": "fr-FR",
+        "isPartOf": { "@id": "https://lgc-jeunesse.lagrandeclasse.fr/#website" },
+        "publisher": { "@id": "https://lgc-jeunesse.lagrandeclasse.fr/#organization" },
+      }} />
       <section className="section section--white formation-hero">
         <div className="container">
           <div className="formation-hero__content">

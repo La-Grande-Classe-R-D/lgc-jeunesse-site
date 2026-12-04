@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import { DecorativeVideo } from "@/components/DecorativeVideo";
 import { JsonLd } from "@/components/JsonLd";
+import { breadcrumbJsonLd } from "@/lib/schema";
 
 export const metadata: Metadata = {
   title: "Réglementation petite enfance | LGC Jeunesse",
@@ -54,6 +55,7 @@ const reminders = [
 export default function ReglementationPage() {
   return (
     <div className="formation-page">
+      <JsonLd data={breadcrumbJsonLd("Réglementation", "/reglementation")} />
       <JsonLd data={{
         "@context": "https://schema.org",
         "@type": "WebPage",
