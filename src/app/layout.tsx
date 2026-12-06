@@ -5,7 +5,6 @@ import "@/styles/semantic.css";
 import "@/styles/components.css";
 import { HeaderWrapper } from "@/components/HeaderWrapper";
 import { Footer } from "@/components/Footer";
-import { ChatbotModal } from "@/components/ChatbotModal";
 import { CookieBanner } from "@/components/CookieBanner";
 import { JsonLd } from "@/components/JsonLd";
 import { Poppins, Open_Sans, Baloo_2 } from "next/font/google";
@@ -123,7 +122,6 @@ export default function RootLayout({
             {children}
           </main>
           <Footer />
-          <ChatbotModal />
           <CookieBanner />
         </div>
       </body>
