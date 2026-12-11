@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { JsonLd } from "@/components/JsonLd";
+import { breadcrumbJsonLd } from "@/lib/schema";
 
 export const metadata: Metadata = {
   title: "Pédagogie petite enfance | LGC Jeunesse",
@@ -55,6 +56,7 @@ const values = [
 export default function PedagogiePage() {
   return (
     <div className="formation-page">
+      <JsonLd data={breadcrumbJsonLd("Pédagogie", "/pedagogie")} />
       <JsonLd data={{
         "@context": "https://schema.org",
         "@type": "WebPage",

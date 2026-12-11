@@ -87,28 +87,28 @@ export default function App() {
       id: 1,
       title: "Garde d’enfants à domicile",
       excerpt: "sorties d’école/crèche, mercredis, vacances, baby-sitting, horaires adaptés",
-      imageUrl: "/asset/daycare-children-playing.jpg",
+      imageUrl: "/asset/18112024-DSC00645.jpg",
       premium: true,
     },
     {
       id: 2,
       title: "Garde bilingue (EN/FR)",
       excerpt: "Cours bilingue et activités en anglais pour les enfants de à partir de 3 ans, avec des professionnels formés et expérimentés",
-      imageUrl: "/asset/nursery-education.jpg",
+      imageUrl: "/asset/18112024-DSC00693.jpg",
       premium: true,
     },
     {
       id: 3,
       title: "Réforme des diplômes du travail social : arrêtés publiés",
       excerpt: "Les nouveaux textes réglementaires définissent les modalités d'obtention des diplômes d'éducateur de jeunes enfants et d'auxiliaire de puériculture.",
-      imageUrl: "/asset/kindergarten-activities.jpg",
+      imageUrl: "/asset/18112024-DSC00719.jpg",
       premium: false,
     },
     {
       id: 4,
       title: "L'accueil de la petite enfance",
       excerpt: "Notre projet d’accueil repose sur une approche bienveillante, individualisée et respectueuse du développement naturel de chaque enfant",
-      imageUrl: "/asset/autumn-children.jpg",
+      imageUrl: "/asset/18112024-DSC00866.jpg",
       premium: true,
     },
   ];
@@ -117,7 +117,7 @@ export default function App() {
     {
       id: 1,
       title: "La Rentrée de la Petite Enfance",
-      imageUrl: "/asset/preschool-classroom.jpg",
+      imageUrl: "/asset/18112024-DSC00647.jpg",
     },
     {
       id: 2,
@@ -128,12 +128,12 @@ export default function App() {
     {
       id: 3,
       title: "Exploration et découverte",
-      imageUrl: "/asset/montessori_geo.jpg",
+      imageUrl: "/asset/18112024-DSC00662.jpg",
     },
     {
       id: 4,
       title: "L'approche Montessori",
-      imageUrl: "/asset/enfant-joue.png",
+      imageUrl: "/asset/18112024-DSC00866.jpg",
     },
   ];
 
