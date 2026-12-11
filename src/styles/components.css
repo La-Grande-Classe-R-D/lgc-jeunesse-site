@@ -131,6 +131,8 @@
   height: 3.4375rem;
   object-fit: contain;
   align-self: center;
+  position: relative;
+  top: -0.25rem;
   margin-right: 0.625rem;
   border-radius: .4rem;
 }
@@ -157,6 +159,11 @@
 
 .header-nav__list::-webkit-scrollbar {
   display: none;
+}
+
+.header-nav__list > li {
+  display: flex;
+  align-items: center;
 }
 
 .header-nav__link {
